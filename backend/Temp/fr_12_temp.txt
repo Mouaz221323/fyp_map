@@ -1,0 +1,30 @@
+{
+  id: "fr_12",
+  name: "FR-12",
+  color: "turquoise",
+  stations: [
+    { id: "taxilla_highway", name: "Taxilla Highway Stop", coord: [72.79867818666546, 33.73754645593509] },
+    { id: "university_of_wah", name: "University of Wah Stop", coord: [72.7890499592209, 33.740981883680604] },
+    { id: "wah_barrier_2", name: "Wah Barrier 2 Stop", coord: [72.77173646269368, 33.74642620310168] },
+    { id: "gulshan_e_anwar", name: "Gulshan-e-Anwar Stop", coord: [72.767054817673, 33.74887701895048] },
+    { id: "jinnah_colony", name: "Jinnah Colony Stop", coord: [72.76224033097326, 33.75161326078707] },
+    { id: "new_city_phase_1", name: "New City Phase 1 Stop", coord: [72.7564534141453, 33.754343626239674] },
+    { id: "losar_sharfo", name: "Losar Sharfo Stop", coord: [72.74977693203708, 33.75509010941692] },
+    { id: "new_city_phase_2", name: "New City Phase 2 Stop", coord: [72.74180005799435, 33.756143742844785] },
+    { id: "bahtar_morh", name: "Bahtar Morh Stop", coord: [72.73309025659977, 33.76002110732598] },
+    { id: "wah_model_town_1", name: "Wah Model Town Phase 1 Stop", coord: [72.72960008146947, 33.76157948599343] },
+    { id: "wah_model_town_2", name: "Wah Model Town Phase 2 Stop", coord: [72.72264524658661, 33.76746353606163] },
+    { id: "swedish_college", name: "Swedish College Stop", coord: [72.72110164331949, 33.771149423471265] },
+    { id: "malakand", name: "Malakand Stop", coord: [72.71899648510092, 33.77658145427489] },
+    { id: "basti", name: "Basti Stop", coord: [72.7184677380674, 33.781969019548995] },
+    { id: "sabri_gali", name: "Sabri Gali Stop", coord: [72.72014007409847, 33.78884102429782] },
+    { id: "wah_barrier_3", name: "Wah Barrier 3 Stop", coord: [72.71951429864893, 33.792051137691104] },
+    { id: "ahmad_nagar", name: "Ahmad Nagar Stop", coord: [72.71694791673806, 33.795239260506165] },
+    { id: "shah_wali_colony", name: "Shah Wali Colony Road Stop", coord: [72.71298492383674, 33.79717233299023] },
+    { id: "cement_factory", name: "Cement Factory Road Stop", coord: [72.70041738153603, 33.80609111539523] },
+    { id: "dhok_dhollian", name: "Dhok Dhollian Stop", coord: [72.69480712348978, 33.810109454188] },
+    { id: "wapda_colony", name: "WAPDA Colony Stop", coord: [72.69050256778277, 33.813201970088556] },
+    { id: "hassan_abdal", name: "Hassan Abdal Stop", coord: [72.6859359928933, 33.81674216674068] },
+    { id: "tipu_sultan_chowk", name: "Tipu Sultan Chowk Stop", coord: [72.68031140057862, 33.82054156903987] }
+  ]
+}

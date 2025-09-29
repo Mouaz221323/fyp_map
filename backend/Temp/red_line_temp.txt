@@ -1,0 +1,34 @@
+{
+    id: "red_line",
+    name: "Red_Line",
+    color: "red",
+    stations: [
+      // ISLAMABAD (North to South)
+      { id: "secretariat", name: "Secretariat Metro Station", coord: [73.09241, 33.73373] },
+      { id: "parade_ground", name: "Parade Ground Metro Station", coord: [73.08388, 33.72502] },
+      { id: "shaheed_e_millat", name: "Shaheed-E-Millat Metro Station", coord: [73.07844, 33.72149] },
+      { id: "7th_avenue", name: "7th Avenue Metro Station", coord: [73.07160, 33.71764] },
+      { id: "stock_exchange", name: "Stock Exchange Metro Station", coord: [73.05937, 33.71141] },
+      { id: "pims", name: "PIMS Metro Station", coord: [73.04705, 33.71488] },
+      { id: "katchery", name: "Kachehry (Katchery) Metro Station", coord: [73.04212, 33.70258] },
+      { id: "ibn_e_sina", name: "Ibn-e-Sina Metro Station", coord: [73.03780, 33.69700] },
+      { id: "chaman", name: "Chaman Metro Station", coord: [73.04358, 33.68953] },
+      { id: "kashmir_highway", name: "Kashmir Highway Metro Station", coord: [73.04780, 33.68452] },
+      { id: "faiz_ahmad_faiz", name: "Faiz Ahmad Faiz Metro Station", coord: [73.05437, 33.67509] },
+      { id: "khayaban_e_johar", name: "Khayaban-e-Johar Metro Station", coord: [73.05929, 33.66851] },
+      { id: "potohar", name: "Potohar Metro Station", coord: [73.06450, 33.66200] }, // Adjusted for correct sequence
+      { id: "ijp_principal", name: "IJ Principal Metro Station", coord: [73.06990, 33.65590] }, // Interchange (IJP Road / N-5)
+      { id: "faizabad", name: "Faizabad Metro Station", coord: [73.08740, 33.66440] },
+      
+      // RAWALPINDI (South to North)
+      { id: "shamsabad", name: "Shamsabad Metro Station", coord: [73.08053, 33.64917] },
+      { id: "6th_road", name: "6th Road Metro Station", coord: [73.07682, 33.64275] },
+      { id: "rehmanabad", name: "Rehmanabad Metro Station", coord: [73.07159, 33.63690] },
+      { id: "chandani_chowk", name: "Chandani Chowk Metro Station", coord: [73.06733, 33.63242] },
+      { id: "waris_khan", name: "Waris Khan Metro Station", coord: [73.06201, 33.62888] },
+      { id: "committee_chowk", name: "Committee Chowk Metro Station", coord: [73.05608, 33.62624] },
+      { id: "liaquat_bagh", name: "Liaquat Bagh Metro Station", coord: [73.05199, 33.62479] },
+      { id: "marir_chowk", name: "Marrir Chowk Metro Station", coord: [73.04944, 33.62250] },
+      { id: "saddar", name: "Saddar Metro Station", coord: [73.04500, 33.61900] }
+    ]
+  },

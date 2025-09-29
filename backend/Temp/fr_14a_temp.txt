@@ -1,0 +1,19 @@
+{
+  id: "fr_14a",
+  name: "FR-14A",
+  color: "turquoise",
+  stations: [
+    { id: "jillani_barakahu", name: "Jillani, Barakahu StopStart", coord: [73.16547041010656, 33.7354324168801] },
+    { id: "col_ammanullah_road", name: "Col. Ammanullah Road Stop", coord: [73.17453339610883, 33.73707696545244] },
+    { id: "athal_chowk", name: "Athal Chowk Stop", coord: [73.17959279465872, 33.739852254143585] },
+    { id: "ghugi", name: "Ghugi Stop", coord: [73.18497418272013, 33.7429518560952] },
+    { id: "bhera_pul", name: "Bhera Pul Stop", coord: [73.18898157276516, 33.74509305304684] },
+    { id: "imtiaz_mart", name: "Imtiaz Mart Stop", coord: [73.19391078475672, 33.74843677084782] },
+    { id: "akbar_niazi", name: "Akbar Niazi Stop", coord: [73.21083923112762, 33.75710597064722] },
+    { id: "phulgran", name: "Phulgran Stop", coord: [73.21256413237506, 33.75810104350982] },
+    { id: "dhok_badam", name: "Dhok Badam Stop", coord: [73.21550551087513, 33.759380577244265] },
+    { id: "punjab_college", name: "Punjab College Stop", coord: [73.21802508066943, 33.76120149687862] },
+    { id: "alwadi_colony", name: "Alwadi Colony Stop", coord: [73.21905128848033, 33.76265947807942] },
+    { id: "satra_meel", name: "Satra Meel StopEnd", coord: [73.2193512730245, 33.76360985965531] }
+  ]
+}

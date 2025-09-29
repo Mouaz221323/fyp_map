@@ -1,0 +1,15 @@
+{
+  id: "orange_line",
+  name: "Orange Line",
+  color: "orange",
+  stations: [
+    { id: "faiz_ahmad_faiz", name: "Faiz Ahmad Faiz Metro Station", coord: [73.05445504582855, 33.67576212439496] },
+    { id: "nha_g9", name: "NHA/G-9 Metro Station", coord: [73.03477748256594, 33.67729096962043] },
+    { id: "g10", name: "G-10 Metro Station", coord: [73.01531118244338, 33.66733454749578] },
+    { id: "police_foundation", name: "Police Foundation Metro Station", coord: [73.00737567122513, 33.662988256844116] },
+    { id: "nust_g12", name: "NUST/G-12 Metro Station", coord: [72.99353972352678, 33.65575460505516] },
+    { id: "g13", name: "G-13 Metro Station", coord: [72.9819049921754, 33.649800372068405] },
+    { id: "golra_morh", name: "Golra Morh Metro Station", coord: [72.96178898603408, 33.64082693265329] },
+    { id: "n5_26_no_chungi", name: "N-5/26 No Chungi Metro Station", coord: [72.94463447745103, 33.63204814017328] }
+  ]
+}

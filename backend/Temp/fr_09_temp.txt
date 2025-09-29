@@ -1,0 +1,32 @@
+{
+  id: "fr_09",
+  name: "FR-09",
+  color: "turquoise",
+  stations: [
+    { id: "khanna_pul", name: "Khanna Pul Stop", coord: [73.1161949722627, 33.62733108659686] },
+    { id: "zia_masjid", name: "Zia Masjid Stop", coord: [73.10763756437214, 33.63669377730927] },
+    { id: "kuri_road", name: "Kuri Road Stop", coord: [73.10354342516152, 33.64214544151229] },
+    { id: "iqbal_town", name: "Iqbal Town Stop", coord: [73.1008858260832, 33.645783014444916] },
+    { id: "dhoke_kala_khan", name: "Dhoke Kala Khan Stop", coord: [73.09776135142181, 33.64968949696819] },
+    { id: "sohan", name: "Sohan Stop", coord: [73.09039294814555, 33.659689615319586] },
+    { id: "faizabad", name: "Faizabad Metro Station", coord: [73.08249366806412, 33.662041846733246] },
+    { id: "ij_principal", name: "IJ Principal Metro Station", coord: [73.07172380085343, 33.65616929023535] },
+    { id: "pindora_chungi", name: "Pindora Chungi Stop", coord: [73.06400037837238, 33.65167756116479] },
+    { id: "katarian_chungi", name: "Katarian Chungi Stop", coord: [73.05843496359965, 33.648738440286564] },
+    { id: "katarian_pull", name: "Katarian Pull Stop", coord: [73.05171756781095, 33.645861491730635] },
+    { id: "cda_i10", name: "CDA Stop, I-10 Stop", coord: [73.04423717160975, 33.64126564716823] },
+    { id: "pully_i10", name: "Pully Stop I-10 Stop", coord: [73.0376544229978, 33.63794004569907] },
+    { id: "mandi_morh", name: "Mandi Morh Stop", coord: [73.03226853762428, 33.634950631366536] },
+    { id: "fauji_colony", name: "Fauji Colony Stop", coord: [73.02763069194708, 33.63259639454644] },
+    { id: "carriage_factory", name: "Carriage Factory Stop", coord: [73.02281331679524, 33.63009261175646] },
+    { id: "westridge", name: "Westridge Stop", coord: [73.01676915662702, 33.62728978351592] },
+    { id: "ctti", name: "CTTI Stop", coord: [73.0108446827128, 33.62381414985785] },
+    { id: "social_security_hospital", name: "Social Security Hospital Stop", coord: [73.00306507064234, 33.61962825439834] },
+    { id: "british_homes", name: "British Homes Stop", coord: [72.99797840113956, 33.61703688385356] },
+    { id: "pir_wadhai_morh", name: "Pir Wadhai Morh Stop", coord: [72.99456734052559, 33.61575362825178] },
+    { id: "kohinoor_mill_colony", name: "Kohinoor Mill Colony Stop", coord: [72.9872006167064, 33.61634428175549] },
+    { id: "kohinoor_mill", name: "Kohinoor Mill Stop", coord: [72.98087424677978, 33.618982172952094] },
+    { id: "golra_morh_chowk", name: "Golra Morh Chowk Stop", coord: [72.97084024586874, 33.62514193401089] },
+    { id: "golra_morh_metro", name: "Golra Morh Metro Station", coord: [72.9620123949586, 33.64133461718908] }
+  ]
+}

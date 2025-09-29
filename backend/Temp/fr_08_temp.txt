@@ -1,0 +1,30 @@
+{
+  id: "fr_08",
+  name: "FR-08",
+  color: "turquoise",
+  stations: [
+    { id: "pims_gate", name: "PIMS Gate Stop", coord: [73.05219063949683, 33.70613588331639] },
+    { id: "children_hospital", name: "Children Hospital Stop", coord: [73.05563782293855, 33.70529188677752] },
+    { id: "g7_g8", name: "G7/G8 Stop", coord: [73.06262480090159, 33.69744680298514] },
+    { id: "zero_point", name: "Zero Point (Pak Monument) Stop", coord: [73.07025011109552, 33.6965438435437] },
+    { id: "cda", name: "CDA Stop", coord: [73.0777008188075, 33.70066088703579] },
+    { id: "aabpara", name: "Aabpara Stop", coord: [73.09045602439208, 33.70821055743954] },
+    { id: "foreign_office", name: "Foreign Office Stop", coord: [73.10126492507214, 33.71252035672244] },
+    { id: "kashmir_chowk", name: "Kashmir Chowk Stop", coord: [73.10639455450755, 33.70741113161869] },
+    { id: "rawal_chowk", name: "Rawal Chowk Stop", coord: [73.1108593938833, 33.69177043639766] },
+    { id: "rawal_town", name: "Rawal Town Stop", coord: [73.11176061610207, 33.6892976898897] },
+    { id: "school_board", name: "School Board Stop", coord: [73.11650276157548, 33.688949535751085] },
+    { id: "rawal_dam_colony", name: "Rawal Dam Colony Stop", coord: [73.12039732918748, 33.68835142149974] },
+    { id: "narc_colony", name: "NARC Colony Stop", coord: [73.13179135300643, 33.68744977871429] },
+    { id: "nih_allergy", name: "NIH Allergy Center Stop", coord: [73.13539624199137, 33.68491441565303] },
+    { id: "shahzad_town", name: "Shahzad Town Stop", coord: [73.1412971019449, 33.67738823201347] },
+    { id: "park_view", name: "Park View (Kuri Road) Stop", coord: [73.14439773546025, 33.674156145547464] },
+    { id: "green_avenue", name: "Green Avenue Stop", coord: [73.14986944190527, 33.66764696178264] },
+    { id: "chatta_bakhtawar", name: "Chatta Bakhtawar Stop", coord: [73.15236926073106, 33.664602030458035] },
+    { id: "gulshan_alhuda", name: "Gulshan Alhuda Stop", coord: [73.15343141551183, 33.658904772686306] },
+    { id: "hostel_city", name: "Hostel City Stop", coord: [73.15421462051229, 33.656136376503866] },
+    { id: "comsats_uni", name: "COMSATS University Stop", coord: [73.15983653063483, 33.65187644444957] },
+    { id: "tamma", name: "Tamma Stop", coord: [73.1623041628477, 33.6481432489141] },
+    { id: "taramri_chowk", name: "Taramri Chowk Stop", coord: [73.16364526735403, 33.64477608923548] }
+  ]
+}

@@ -1,0 +1,30 @@
+ {
+  id: "fr_07",
+  name: "FR-07",
+  color: "turquoise",
+  stations: [
+    { id: "pims_gate", name: "PIMS Gate Stop", coord: [73.05216028675356, 33.70616617946569] },
+    { id: "children_hospital", name: "Children Hospital Stop", coord: [73.0555967115912, 33.70536325725273] },
+    { id: "nori_hospital", name: "NORI Hospital Stop", coord: [73.0538356992533, 33.698473195122816] },
+    { id: "dental_hospital", name: "Dental Hospital Stop", coord: [73.04903449555651, 33.69985776964323] },
+    { id: "g8_markaz", name: "G-8 Markaz Stop", coord: [73.04747550908374, 33.69893825963391] },
+    { id: "development_park", name: "Development Park Stop", coord: [73.04810274158216, 33.69563682600024] },
+    { id: "chaman", name: "Chaman Metro Station", coord: [73.04385541219196, 33.691815045520826] },
+    { id: "g9_4_park", name: "G-9/4 Park Stop", coord: [73.03702571463194, 33.689399995348644] },
+    { id: "karachi_company", name: "Karachi Company Stop", coord: [73.0345638844653, 33.68880567157356] },
+    { id: "g9_markaz", name: "G-9 Markaz Stop", coord: [73.03027011035985, 33.689496373767724] },
+    { id: "police_flats", name: "Police Flats Stop", coord: [73.02518340294944, 33.68444381365828] },
+    { id: "college_morh", name: "College Morh Stop", coord: [73.01911600479768, 33.681466087015] },
+    { id: "g10_markaz", name: "G-10 Markaz Stop", coord: [73.01467664393827, 33.67659549833352] },
+    { id: "pha_flats", name: "PHA Flats Stop", coord: [73.01191386856817, 33.67524690177186] },
+    { id: "tanki", name: "Tanki Stop", coord: [73.00988611866053, 33.67406833563699] },
+    { id: "greenbelt_g10_g11", name: "Greenbelt G-10/G-11 Stop", coord: [73.00756869011039, 33.67284510973816] },
+    { id: "ims", name: "Institute of Modern Studies Stop", coord: [73.00277290033485, 33.671809371984004] },
+    { id: "g11_markaz", name: "G-11 Markaz Stop", coord: [72.99776253393091, 33.669720001052134] },
+    { id: "mehrabad", name: "Mehrabad Stop", coord: [72.989691509101, 33.666426661336104] },
+    { id: "nust_g12", name: "NUST/G-12 Metro Station", coord: [72.99286171425454, 33.65646053179301] },
+    { id: "district_court", name: "District Court Stop", coord: [72.9974764232923, 33.65948665313629] },
+    { id: "ak_brohi", name: "A. K. Brohi Road Stop", coord: [73.00322273942524, 33.662499308467986] },
+    { id: "police_foundation", name: "Police Foundation Metro Station", coord: [73.00625640905135, 33.66335432224721] }
+  ]
+}

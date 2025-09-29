@@ -1,0 +1,14 @@
+{
+  id: "fr_04a",
+  name: "FR-04A",
+  color: "turquoise",
+  stations: [
+    { id: "bari_imam", name: "Bari Imam Stop", coord: [73.10941266227061, 33.74350617039433] },
+    { id: "muhallah_noori_bagh", name: "Muhallah Noori Bagh Stop", coord: [73.11296923627296, 33.74440346075563] },
+    { id: "community_health", name: "Community Health Centre Stop", coord: [73.11762971223654, 33.74462054360711] },
+    { id: "d_type_quaid", name: "D-Type Quaid-e-Azam Colony Stop", coord: [73.12014507496554, 33.744747612980014] },
+    { id: "c_type_quaid", name: "C-Type Quaid-e-Azam Colony Stop", coord: [73.12484015696751, 33.744835529126085] },
+    { id: "babul_quaid", name: "Babul Quaid Stop", coord: [73.12946976672325, 33.74502952795763] },
+    { id: "quaid_university", name: "Quaid-e-Azam University Stop", coord: [73.13955380018301, 33.74514658065115] }
+  ]
+}

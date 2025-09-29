@@ -1,0 +1,25 @@
+{
+  id: "fr_14",
+  name: "FR-14",
+  color: "turquoise",
+  stations: [
+    { id: "jillani_barakahu", name: "Jillani, Barakahu StopStart", coord: [73.16549095620329, 33.735442988185675] },
+    { id: "shahdara", name: "Shahdara Stop", coord: [73.1592431308827, 33.734495055796096] },
+    { id: "malpur", name: "Malpur Stop", coord: [73.14401839629062, 33.72891249866999] },
+    { id: "lakeview_park", name: "Lakeview Park Stop", coord: [73.13610420982776, 33.72291868163093] },
+    { id: "kashmir_chowk", name: "Kashmir Chowk Stop", coord: [73.10635935579582, 33.70733168754218] },
+    { id: "rawal_chowk", name: "Rawal Chowk Stop", coord: [73.11048278761288, 33.69244135236416] },
+    { id: "garden_avenue", name: "Garden Avenue Stop", coord: [73.10734371883188, 33.68554043512895] },
+    { id: "margalla_town", name: "Margalla Town Stop", coord: [73.10182985048573, 33.68120883747166] },
+    { id: "itp_centre", name: "ITP Centre Stop", coord: [73.09319629304895, 33.671699686948735] },
+    { id: "sohan", name: "Sohan Stop", coord: [73.09040953968898, 33.65967665344329] },
+    { id: "faizabad", name: "Faizabad Metro Station", coord: [73.08251629853078, 33.66204796570815] },
+    { id: "ij_principal", name: "IJ Principal Metro Station", coord: [73.07204676315185, 33.65594512809833] },
+    { id: "pindora_chungi", name: "Pindora Chungi Stop", coord: [73.06447067239274, 33.6518711234692] },
+    { id: "katarian_chungi", name: "Katarian Chungi Stop", coord: [73.05847982179657, 33.64872529324795] },
+    { id: "katarian_pull", name: "Katarian Pull Stop", coord: [73.05168503681955, 33.6458562619118] },
+    { id: "cda_i10", name: "CDA Stop, I10 Stop", coord: [73.04417645360347, 33.64128382064278] },
+    { id: "pully_i10", name: "Pully Stop I-10 Stop", coord: [73.03766092248736, 33.637877074507294] },
+    { id: "mandi_morh", name: "Mandi Morh Stop", coord: [73.03094824459606, 33.63435901186813] }
+  ]
+}

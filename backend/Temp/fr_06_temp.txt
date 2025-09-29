@@ -1,0 +1,28 @@
+{
+  id: "fr_03b",
+  name: "FR-03B",
+  color: "turquoise",
+  stations: [
+    { id: "pims_gate", name: "PIMS Gate Stop", coord: [73.05229423051236, 33.70624002397808] },
+    { id: "tipu_market", name: "Tipu Market Stop", coord: [73.04229622337533, 33.70078291232921] },
+    { id: "ibn_e_sina_metro", name: "Ibn-e-Sina Metro Station", coord: [73.03941466024986, 33.69675148123636] },
+    { id: "g9_4_park", name: "G-9/4 Park Stop", coord: [73.03707030750364, 33.68929447319743] },
+    { id: "margalla_ground_g9", name: "Margalla Ground G-9 Stop", coord: [73.0340354915516, 33.68514603679165] },
+    { id: "g9_markaz", name: "G-9 Markaz Stop", coord: [73.03023731389081, 33.68948904821291] },
+    { id: "ibn_e_sina_road_g9", name: "Ibn-e-Sina Road G-9 Stop", coord: [73.03616575914218, 33.69770791138861] },
+    { id: "f9_ravi_gate", name: "F-9 Park Ravi Gate Stop", coord: [73.0286042894571, 33.70956959383515] },
+    { id: "shaheen_chowk", name: "Shaheen Chowk Stop", coord: [73.02691251274754, 33.71241711639719] },
+    { id: "f9_khyber_gate", name: "F-9 Park Khyber Gate Stop", coord: [73.02088911842901, 33.70987213376087] },
+    { id: "paf_hospital", name: "PAF Hospital Stop", coord: [73.01649835947023, 33.70765619947307] },
+    { id: "pakistan_gate_dci", name: "Pakistan Gate DCI Stop", coord: [73.0093690614726, 33.702177244918786] },
+    { id: "maroof_hospital", name: "Maroof International Hospital Stop", coord: [73.01332767356006, 33.69699950403645] },
+    { id: "f10_markaz", name: "F-10 Markaz Stop", coord: [73.01269790294988, 33.69419785533677] },
+    { id: "imcb_f10_4", name: "IMCB F-10/4 Stop", coord: [73.00595299536201, 33.69094943255567] },
+    { id: "f10_f11_greenbelt", name: "F-10/F-11 Greenbelt Stop", coord: [72.99695281192854, 33.68672478993502] },
+    { id: "major_road", name: "Major Road Stop", coord: [72.99411748760755, 33.68596596481906] },
+    { id: "f11_markaz", name: "F-11 Markaz Stop", coord: [72.9887869599718, 33.6827122138338] },
+    { id: "opf", name: "OPF Stop", coord: [72.98464444398459, 33.68554988440523] },
+    { id: "golra_sharif_f11", name: "Golra Sharif F-11 Stop", coord: [72.98214312254305, 33.689168827346656] },
+    { id: "golra_sharif_darbar", name: "Golra Sharif Darbar Stop", coord: [72.97601618198843, 33.688038311041986] }
+  ]
+}

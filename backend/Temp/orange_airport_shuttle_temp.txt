@@ -1,0 +1,12 @@
+{
+  id: "orange_airport_shuttle",
+  name: "Orange Line Airport Shuttle",
+  color: "orange",
+  stations: [
+    { id: "n5_26_no_chungi", name: "N-5/26 No Chungi Metro Station", coord: [72.94460179043908, 33.63205544317336] },
+    { id: "badhana_kalan", name: "Badhana Kalan Stop", coord: [ 72.9140130507506, 33.61650834578304] },
+    { id: "motorway_interchange", name: "Motorway Interchange Stop", coord: [72.8701323753588, 33.58978873269174] },
+    { id: "rakh_pind_ranjhan", name: "Rakh Pind Ranjhan Stop", coord: [ 72.86032748658577, 33.57553288593813] },
+    { id: "islamabad_airport", name: "Islamabad Int. Airport Stop", coord: [72.83702535947286, 33.55602867118903] }
+  ]
+}

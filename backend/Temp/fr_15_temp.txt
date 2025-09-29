@@ -1,0 +1,23 @@
+{
+  id: "fr_15",
+  name: "FR-15",
+  color: "turquoise",
+  stations: [
+    { id: "khanna_pul", name: "Khanna Pul StopStart", coord: [73.11594820904642, 33.62695588121238] },
+    { id: "fazaia", name: "Fazaia Stop", coord: [73.12033127113793, 33.62063517009455] },
+    { id: "gangal", name: "Gangal Stop", coord: [73.1260866037149, 33.61290875081944] },
+    { id: "koral_chowk", name: "Koral Chowk Stop", coord: [73.1326849609563, 33.60406361930624] },
+    { id: "gulberg", name: "Gulberg Stop", coord: [73.13793051523709, 33.59851653425111] },
+    { id: "tuth", name: "Tuth Stop", coord: [73.1470331478336, 33.585146607413314] },
+    { id: "pwd_housing", name: "PWD Housing Society Stop", coord: [73.15344888274157, 33.57631844032616] },
+    { id: "soan_garden_e", name: "Soan Garden E Block Stop", coord: [73.15979092447733, 33.56791598879127] },
+    { id: "soan_garden_g", name: "Soan Garden G Block Stop", coord: [73.16456686792762, 33.561524747587846] },
+    { id: "soan_garden_h", name: "Soan Garden H Block Stop", coord: [73.16787051953638, 33.55725336737992] },
+    { id: "river_garden", name: "River Garden Stop", coord: [73.17298041533144, 33.55041498452247] },
+    { id: "kaak_pul", name: "Kaak Pul Stop", coord: [73.17922666000995, 33.54192898116233] },
+    { id: "dha_gate_8", name: "DHA Gate 8 Stop", coord: [73.18087529770403, 33.53880097149653] },
+    { id: "dha_gate_7", name: "DHA Gate 7 Stop", coord: [73.181258415193, 33.5321915565592] },
+    { id: "suparco", name: "Suparco Stop", coord: [73.17964631421937, 33.52040324097113] },
+    { id: "t_chowk", name: "T Chowk Stop", coord: [73.17907542926528, 33.514436227829634] }
+  ]
+}

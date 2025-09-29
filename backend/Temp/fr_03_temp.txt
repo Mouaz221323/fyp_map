@@ -1,0 +1,22 @@
+{
+    id: "fr_03a",
+    name: "FR-03A",
+    color: "turquoise",
+    stations: [
+      { id: "pims_gate", name: "PIMS Gate Stop", coord: [73.05213699537343, 33.706125712277164] },
+      { id: "pims", name: "PIMS Metro Station", coord: [73.04775381145323, 33.705810349180034] },
+      { id: "f8_katchery", name: "F-8 Katchery Stop", coord: [73.03923721330187, 33.708942548202344] },
+      { id: "f8_markaz", name: "F-8 Markaz Stop", coord: [73.03740701783055, 33.711498416157625] },
+      { id: "f9_ravi_gate", name: "F-9 Park Ravi Gate Stop", coord: [73.02855491472404, 33.70959902237445] },
+      { id: "shaheen_chowk", name: "Shaheen Chowk Stop", coord: [73.02707340539398, 33.712284155805385] },
+      { id: "bahria_university", name: "Bahria University Stop", coord: [73.03070425244614, 33.71544148547944] },
+      { id: "naval_complex", name: "Naval Complex Stop", coord: [73.03816624158328, 33.7191183211108] },
+      { id: "faisal_masjid", name: "Faisal Masjid Stop", coord: [73.03920957621207, 33.727958871430566] },
+      { id: "parveen_shakir", name: "Parveen Shakir Road Stop", coord: [73.0455123513901, 33.72300965834147] },
+      { id: "kohsar_road", name: "Kohsar Road Stop", coord: [73.05255960535445, 33.726926243010915] },
+      { id: "jinnah_super", name: "Jinnah Super Market Stop", coord: [73.05799205004345, 33.72235652597829] },
+      { id: "margalla_college", name: "Margalla College Stop", coord: [73.06414071503457, 33.725787123679176] },
+      { id: "old_zoo", name: "Old Zoo Stop", coord: [73.06317892177142, 33.73236658474674] },
+      { id: "saidpur_village", name: "Saidpur Village Stop", coord: [73.06708506897517, 33.73995495795303] }
+    ]
+  }

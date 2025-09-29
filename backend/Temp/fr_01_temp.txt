@@ -1,0 +1,32 @@
+ {
+    id: "fr_01",
+    name: "FR-01",
+    color: "turquoise",
+    stations: [
+      { id: "khanna_pul", name: "Khanna Pul Stop", coord: [73.11679578705015, 33.62744722126564] }, // User updated (Lon, Lat)
+      { id: "kuri_road", name: "Kuri Road Stop", coord: [73.10353178100779, 33.642126217083856] }, // User updated (Lon, Lat)
+      { id: "iqbal_town", name: "Iqbal Town Stop", coord: [73.10089330694701, 33.64576879044359] }, // User updated (Lon, Lat)
+      { id: "dhoke_kala_khan", name: "Dhoke Kala Khan Stop", coord: [73.09778452947155, 33.64973189878742] }, // Corrected for path continuity
+      { id: "sohan", name: "Sohan Stop", coord: [73.09116186521014, 33.65967267706037] }, // Corrected for path continuity
+      { id: "faizabad", name: "Faizabad Metro Station", coord: [73.08056615277097, 33.66112099788956] }, // Interchange (Red Line coord retained)
+      { id: "i8_markaz", name: "I-8 Markaz Stop", coord: [73.06070784787374, 33.66722728555852] }, // User updated (Lon, Lat)
+      { id: "ij_principal", name: "IJ Principal Metro Station", coord: [73.07174604616527, 33.656491421203334] }, // Interchange (Red Line coord retained)
+      { id: "potohar", name: "Potohar Metro Station", coord: [73.06375605198215, 33.66159943449418] }, // Interchange (Red Line coord retained)
+      { id: "mci_model_school", name: "MCI Model School Stop", coord: [73.0603715206931, 33.65947977442264] }, // User updated (Lon, Lat)
+      { id: "cda_complaint", name: "CDA Complaint Center Stop", coord: [73.05677690273569, 33.65806124531851] }, // User updated (Lon, Lat)
+      { id: "ogti", name: "OGTI Stop", coord: [ 73.05191701274467, 33.65496412619828] }, // User updated (Lon, Lat)
+      { id: "sui_gas", name: "Sui Gas Stop", coord: [ 73.04847312254124, 33.65333444991635,] }, // User updated (Lon, Lat)
+      { id: "ptcl_i10", name: "PTCL I-10 Stop", coord: [73.04120553511032,33.64928624425845] }, // User updated (Lon, Lat)
+      { id: "iesco_i10", name: "IESCO I-10 Markaz Stop", coord: [ 73.03766501939857, 33.64733922833419] }, // User updated (Lon, Lat)
+      { id: "korang_road", name: "Korang Road Stop", coord: [73.0308355636807, 33.64384557131607] }, // User updated (Lon, Lat)
+      { id: "mandi_morh", name: "Mandi Morh Stop", coord: [73.03353280128353, 33.63689416027373] }, // User updated (Lon, Lat)
+      { id: "metro_cash_carry", name: "Metro Cash and Carry Stop", coord: [73.02472883159781, 33.64023942963324] }, // User updated (Lon, Lat)
+      { id: "islamabad_medical", name: "Islamabad Medical Complex Stop", coord: [ 73.0172449450693, 33.64909082272091] }, // User updated (Lon, Lat)
+      { id: "bahria_university", name: "Bahria University H-11 Stop", coord: [73.02198088561349, 33.65243421624556] }, // User updated (Lon, Lat)
+      { id: "iiui", name: "Islaamic International University Stop", coord: [ 73.0188462590618, 33.65918551434325] }, // User updated (Lon, Lat)
+      { id: "fast_uni", name: "FAST University Stop", coord: [ 73.01558347667779, 33.65715786109373] }, // User updated (Lon, Lat)
+      { id: "police_lines", name: "Police Lines Stop", coord: [73.01042402525282, 33.6551634223298] }, // User updated (Lon, Lat)
+      { id: "police_foundation", name: "Police Foundation Metro Station", coord: [73.00736263280103, 33.662874344489296] }, // User updated (Lon, Lat)
+      { id: "nust_g12", name: "NUST/G-12 Metro Station", coord: [ 72.98209254320149,33.64985087047007] } // Interchange (FR-02 coord retained)
+    ]
+  }

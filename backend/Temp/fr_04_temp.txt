@@ -1,0 +1,32 @@
+{
+  id: "fr_04",
+  name: "FR-04",
+  color: "turquoise",
+  stations: [
+    { id: "pims_gate", name: "PIMS Gate Stop", coord: [73.05217999990123, 33.706199555280875] },
+    { id: "children_hospital", name: "Children Hospital Stop", coord: [73.05565294843815, 33.70540294094985] },
+    { id: "rescue_15", name: "Rescue 15 Stop", coord: [73.05949662254358, 33.70009465813089] },
+    { id: "bank_colony", name: "Bank Colony Stop", coord: [73.06196833418868, 33.7005650644284] },
+    { id: "salai_centre", name: "Salai Centre Stop", coord: [73.06644547836625, 33.70291826224386] },
+    { id: "sitara_market", name: "Sitara Market Stop", coord: [73.06707522466962, 33.706225214804306] },
+    { id: "pully", name: "Pully Stop", coord: [73.07045632160657, 33.70690693893014] },
+    { id: "iqbal_hall", name: "Iqbal Hall Stop", coord: [73.0746034648787, 33.70924058091616] },
+    { id: "g6_1_2", name: "G-6/1,2 Stop", coord: [73.08037974833677, 33.71266629485958] },
+    { id: "melody_market", name: "Melody Market Stop", coord: [73.08401498330058, 33.71470849251124] },
+    { id: "abpara_market", name: "Abpara Market Stop", coord: [73.08882615588871, 33.709418818041314] },
+    { id: "youth_hostel", name: "Youth Hostel Stop", coord: [73.09163468206347, 33.710268123625035] },
+    { id: "metropolitan_corp", name: "Metropolitan Corporation Stop", coord: [73.08774458021529, 33.71540877610129] },
+    { id: "icb_college", name: "ICB College Stop", coord: [73.08912684896463, 33.717347807269924] },
+    { id: "nadra_chowk", name: "NADRA Chowk Stop", coord: [73.0955346225445, 33.72005476431037] },
+    { id: "lodges_park", name: "Lodges Park Stop", coord: [73.09852722439284, 33.71612820039866] },
+    { id: "sukh_chayn_park", name: "Sukh Chayn Park Stop", coord: [73.10001045988251, 33.71337570981823] },
+    { id: "ministry_foreign_affairs", name: "Ministry of Foreign Affairs Stop", coord: [73.10382222439287, 33.718246677587786] },
+    { id: "radio_pakistan", name: "Radio Pakistan Stop", coord: [73.10075377730084, 33.722208843545765] },
+    { id: "national_library", name: "National Library Stop", coord: [73.10276016487386, 33.724795556627086] },
+    { id: "secretariat_police", name: "Secretariat Police Station Stop", coord: [73.10745258421218, 33.72710525703916] },
+    { id: "diplomatic_enclave_4", name: "Diplomatic Enclave Gate 4 Stop", coord: [73.11076109630635, 33.730898406196296] },
+    { id: "aiwan_e_sadar", name: "Aiwan e Sadar Colony Stop", coord: [73.10851793603882, 33.73407048920404] },
+    { id: "muslim_colony", name: "Muslim Colony Stop", coord: [73.1080611202004, 33.73772920773031] },
+    { id: "bari_imam", name: "Bari Imam Stop", coord: [73.1096232191667, 33.74345056788495] }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  id: "fr_11",
+  name: "FR-11",
+  color: "turquoise",
+  stations: [
+    { id: "golra_morh_metro", name: "Golra Morh Metro Station", coord: [72.96199561540533, 33.641359255393446] },
+    { id: "golra_morh_chowk", name: "Golra Morh Chowk Stop", coord: [72.96866875410905, 33.625926441260305] },
+    { id: "imcg_i14", name: "IMCG I-14 Stop", coord: [72.97076925585952, 33.62134335529431] },
+    { id: "riphah_int_university", name: "Riphah Int University Stop", coord: [72.96966846215419, 33.61636078847498] },
+    { id: "main_road_st32_chowk", name: "Main Road - St 32 Chowk Stop", coord: [72.9700590664075, 33.611496224286796] },
+    { id: "mian_chowk", name: "Mian Chowk Stop", coord: [72.9630217211607, 33.608888449010735] },
+    { id: "shaheed_chowk_i14", name: "Shaheed Chowk I-14 Stop", coord: [72.96040991499913, 33.60671617502591] },
+    { id: "rana_chowk", name: "Rana Chowk Stop", coord: [72.94014035762545, 33.597825355127576] },
+    { id: "pha_flats", name: "PHA Flats Stop", coord: [72.93492088246175, 33.59497881148689] },
+    { id: "noon_i16", name: "Noon I-16 Stop", coord: [72.92542551164142, 33.590054600479974] }
+  ]
+}

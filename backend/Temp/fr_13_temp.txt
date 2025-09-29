@@ -1,0 +1,26 @@
+{
+  id: "fr_13",
+  name: "FR-13",
+  color: "turquoise",
+  stations: [
+    { id: "golra_morh", name: "Golra Morh Metro Station Start", coord: [72.962096065263, 33.64140063021969] },
+    { id: "n5_26_no_chungi", name: "N-5/26 No Chungi Metro Station", coord: [72.94467798659004, 33.63231020400703] },
+    { id: "top_city", name: "Top City Stop", coord: [72.86153185389034, 33.58451931926953] },
+    { id: "dhuma", name: "Dhuma Stop", coord: [72.84462702392621, 33.598710540970096] },
+    { id: "pechs", name: "PECHS Stop", coord: [72.8328695217382, 33.5961593457138] },
+    { id: "mohri_patak", name: "Mohri Patak Stop", coord: [72.82300080394495, 33.5952654476574] },
+    { id: "dhoke_miskeen", name: "Dhoke Miskeen Stop", coord: [72.80772031219037, 33.59807458025059] },
+    { id: "graceland", name: "Graceland Housing Society Stop", coord: [72.7848726072161, 33.597841020938695] },
+    { id: "mangial", name: "Mangial Stop", coord: [72.77725871307845, 33.60050887688993] },
+    { id: "doiyan", name: "Doiyan Stop", coord: [72.76991666302054, 33.59877730108682] },
+    { id: "qutbal", name: "Qutbal Stop", coord: [72.75837213808668, 33.59858034608759] },
+    { id: "bangu_chowk", name: "Bangu Chowk Stop", coord: [72.74949742196638, 33.59819497316061] },
+    { id: "hattar", name: "Hattar Stop", coord: [72.71576553059114, 33.59493254526331] },
+    { id: "hattar_choki", name: "Hattar Choki Stop", coord: [72.70002749049104, 33.59429558551939] },
+    { id: "garhi_hasu_khan", name: "Garhi Hasu Khan Stop", coord: [72.68583468361967, 33.58990746242513] },
+    { id: "avenue_03", name: "The Avenue 03 Stop", coord: [72.66723121673714, 33.59040962586203] },
+    { id: "akram_city", name: "Akram City Stop", coord: [72.65613428142804, 33.58017378524579] },
+    { id: "civil_city_road", name: "Civil City Road Stop", coord: [72.64995082123394, 33.574378131661994] },
+    { id: "fateh_jang", name: "Fateh Jang Stop", coord: [72.64231099339607, 33.56665676756561] }
+  ]
+}

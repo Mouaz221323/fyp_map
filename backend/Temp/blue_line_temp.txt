@@ -1,0 +1,22 @@
+{
+  id: "blue_line",
+  name: "Blue Line",
+  color: "blue",
+  stations: [
+    { id: "pims_gate", name: "PIMS Gate StopStart", coord: [73.05057058529795, 33.70538491227568] },
+    { id: "children_hospital", name: "Children Hospital Stop", coord: [73.05589208787016, 33.70575085041694] },
+    { id: "g7_g8", name: "G7/G8 Stop", coord: [73.06249137425259, 33.69650506936728] },
+    { id: "h8_shakarparia", name: "H-8 / Shakarparia Stop", coord: [73.07288313394831, 33.68392981873134] },
+    { id: "i8_parade_ground", name: "I-8 / Parade Ground Stop", coord: [73.08102551441512, 33.67320924108789] },
+    { id: "sohan", name: "Sohan Stop", coord: [73.09117684421005, 33.65966898777431] },
+    { id: "dhoke_kala_khan", name: "Dhoke Kala Khan Stop", coord: [73.09837803571533, 33.65009170925064] },
+    { id: "iqbal_town", name: "Iqbal Town Stop", coord: [73.10170668517765, 33.64581575487922] },
+    { id: "kuri_road", name: "Kuri Road Stop", coord: [73.10409948421075, 33.642743664850556] },
+    { id: "zia_masjid", name: "Zia Masjid Stop", coord: [73.10792796263736, 33.63719237695854] },
+    { id: "khanna_pul", name: "Khanna Pul Stop", coord: [73.11523397573116, 33.627425845620785] },
+    { id: "fazaia", name: "Fazaia Stop", coord: [73.12043432564455, 33.62066034612398] },
+    { id: "gangal", name: "Gangal Stop", coord: [73.1259468056679, 33.6132355016112] },
+    { id: "koral_chowk", name: "Koral Chowk Stop", coord: [73.13269981625905, 33.604059703659956] },
+    { id: "gulberg", name: "Gulberg Stop", coord: [73.1380402198636, 33.5984479226245] }
+  ]
+}

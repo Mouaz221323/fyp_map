@@ -1,0 +1,17 @@
+{
+  id: "green_line",
+  name: "Green Line",
+  color: "green",
+  stations: [
+    { id: "pims_gate", name: "PIMS Gate StopStart", coord: [73.05056396192809, 33.705407272859986] },
+    { id: "children_hospital", name: "Children Hospital Stop", coord: [73.0558388222709, 33.705641252649784] },
+    { id: "g7_g8", name: "G7/G8 Stop", coord: [73.06272141519538, 33.69668546273059] },
+    { id: "cda_stop", name: "CDA Stop", coord: [73.0777338020322, 33.700729908938584] },
+    { id: "aabpara", name: "Aabpara Stop", coord: [73.08788765499338, 33.70574608335869] },
+    { id: "foreign_office", name: "Foreign Office Stop", coord: [73.10093761572233, 33.71261566871885] },
+    { id: "lakeview_park", name: "Lakeview Park Stop", coord: [73.13543230991007, 33.72299242561019] },
+    { id: "malpur", name: "Malpur Stop", coord: [73.14462359530673, 33.72970405540958] },
+    { id: "shahdara", name: "Shahdara Stop", coord: [73.15928796875193, 33.73479124453501] },
+    { id: "jillani_barakahu", name: "Jillani, Barakahu StopEnd", coord: [73.1654711433214, 33.735368690204254] }
+  ]
+}

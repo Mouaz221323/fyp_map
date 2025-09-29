@@ -1,0 +1,29 @@
+{
+  "id": "fr_10",
+  "name": "FR-10",
+  "color": "turquoise",
+  "stations": [
+    { "id": "golra_morh_metro", "name": "Golra Morh Metro Station", "coord": [72.96255639265317, 33.64179762633483] },
+    { "id": "g_13_metro", "name": "G-13 Metro Station", "coord": [72.98071837295663, 33.65035345553745] },
+    { "id": "nust_g_12", "name": "NUST/G-12 Metro Station", "coord": [72.99292975687244, 33.65635823098562] },
+    { "id": "a_k_brohi_road", "name": "A. K. Brohi Road Stop", "coord": [73.0024274999535, 33.662277889445136] },
+    { "id": "g_11_markaz", "name": "G-11 Markaz Stop", "coord": [72.9977238558985, 33.669665127136504] },
+    { "id": "federal_gov_college_f_11", "name": "Federal Government College F-11 Stop", "coord": [72.99634442168026, 33.67887711166976] },
+    { "id": "f_11_markaz", "name": "F-11 Markaz Stop", "coord": [72.98890452304197, 33.68281942659189] },
+    { "id": "opf", "name": "OPF Stop", "coord": [72.98502170097292, 33.6856437372248] },
+    { "id": "golra_sharif_f_11", "name": "Golra Sharif F-11 Stop", "coord": [72.98209171711154, 33.68907606406589] },
+    { "id": "npf_society_gate", "name": "NPF Society Gate Stop", "coord": [72.98542958142636, 33.70082447185688] },
+    { "id": "multi_gate", "name": "Multi Gate Stop", "coord": [72.98242028605355, 33.70501727655583] },
+    { "id": "islamabad_international_hospital", "name": "Islamabad International Hospital (E-11/2) Stop", "coord": [72.96825894729989, 33.702798796354976] },
+    { "id": "d_12_service_road", "name": "D-12 Service Road Stop", "coord": [72.96055580006195, 33.70026318168933] },
+    { "id": "iesco_d_12", "name": "IESCO D-12 Stop", "coord": [72.95343357202411, 33.697005833223656] },
+    { "id": "d_12_markaz", "name": "D-12 Markaz Stop", "coord": [72.95077566792172, 33.70067365178268] },
+    { "id": "sangjani", "name": "Sangjani Stop", "coord": [72.85393094539005, 33.67514035308603] },
+    { "id": "b_17_gate_1", "name": "B-17 Gate No. 1 Stop", "coord": [72.83963583493717, 33.68788757746955] },
+    { "id": "b_17_gate_2", "name": "B-17 Gate No. 2 Stop", "coord": [72.83455311861307, 33.69491905712032] },
+    { "id": "taxilla_bypass", "name": "Taxilla Bypass Stop", "coord": [72.81387216506145, 33.71133123652285] },
+    { "id": "wahdat_colony", "name": "Wahdat Colony Stop", "coord": [72.80499302356013, 33.7253997910991] },
+    { "id": "timber_market", "name": "Timber Market Stop", "coord": [72.80435247129728, 33.73074095256398] },
+    { "id": "taxilla_highway", "name": "Taxilla Highway Stop", "coord": [72.7999269190121, 33.73690707127284] }
+  ]
+}
